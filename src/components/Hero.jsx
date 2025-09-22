@@ -1,5 +1,7 @@
 import React from "react";
 import Button from "./Button";
+import { ReactTyped } from "react-typed";
+
 export const Hero = () => {
   return (
     <section className="h-[80vh] bg-black text-white flex justify-center items-center ">
@@ -12,7 +14,15 @@ export const Hero = () => {
         </h1>
         <h1 className=" text-xl md:text-4xl font-bold ">
           Fast, Flexible Financing for{" "}
-          <span className="text-gray-600">BTC|</span>
+          <span className="text-gray-400">
+            {" "}
+            <ReactTyped
+              strings={["BTC", "SASS", "BTB"]}
+              typeSpeed={40}
+              backSpeed={50}
+              loop
+            />
+          </span>
         </h1>
         <h1 className="text-gray-600 font-bold text-md md:text-2xl my-5 ">
           Monitor your data analytics to increase revenue for BTB, BTC & SASS

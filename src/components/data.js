@@ -1,5 +1,37 @@
-export const cardContents = [];
+export const cardContents = [
+  {
+    id: 1,
+    image: "https://dataly-nine.vercel.app/assets/single-ccB0TG_G.png",
+    title: "Single User",
+    price: "$149",
+    storage: 500,
+    user: 1,
+    gig: 2,
+    cardBg: "bg-white",
+  },
 
+  {
+    id: 2,
+    image: "https://dataly-nine.vercel.app/assets/double-Ce-chaui.png",
+    title: "Double User",
+    price: "$200",
+    storage: 600,
+    user: 2,
+    gig: 4,
+    cardBg: "bg-gray-100",
+  },
+
+  {
+    id: 3,
+    image: "https://dataly-nine.vercel.app/assets/triple-B89Prm7w.png",
+    title: "Tripple User",
+    price: "$419",
+    storage: 700,
+    user: 3,
+    gig: 5,
+    cardBg: "bg-white",
+  },
+];
 export const testimonials = [
   {
     id: 1,

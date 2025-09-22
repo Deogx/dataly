@@ -5,6 +5,9 @@ import "./App.css";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Analytics from "./components/Analytics";
+import Newsletter from "./components/NewsLetter";
+import Products from "./components/Products";
 import Testimonial from "./components/Testimonial";
 
 function App() {
@@ -12,6 +15,9 @@ function App() {
     <div>
       <Navbar />
       <Hero />
+      <Analytics />
+      <Newsletter />
+      <Products />
       <Testimonial />
       <Footer />
     </div>
